@@ -1,0 +1,465 @@
+{
+    "stories": [
+        {
+            "story_id": "32ad5631-6473-42ce-b5e4-bfb52f37a170",
+            "story_title": "Trump Threatens Iran Nuclear Facilities",
+            "canonical_entities": [
+                "Iran",
+                "Trump",
+                "Donald Trump",
+                "America",
+                "American"
+            ],
+            "keywords": {
+                "high": [
+                    "Trump",
+                    "Iran",
+                    "Nuclear"
+                ],
+                "medium": [
+                    "Tehran",
+                    "Sanctions",
+                    "Military"
+                ],
+                "low": [
+                    "Ballistic",
+                    "Enrichment",
+                    "Diplomacy"
+                ]
+            },
+            "status": "active",
+            "first_seen": "2026-05-14",
+            "last_updated": "2026-05-14",
+            "timeline": [
+                {
+                    "event_id": "339944ca-fe74-46d1-8c6f-9a67b0952af7",
+                    "event_title": "Trump Threatens Iran Nuclear Facilities",
+                    "date": "2026-05-14",
+                    "batch_id": "batch_20260514_125153",
+                    "summary": "During a campaign event in Florida, Donald Trump signaled a return to maximum pressure, suggesting pre-emptive strikes if Iran continues enrichment.",
+                    "new_entities_introduced": [
+                        "Iran",
+                        "Trump",
+                        "Donald Trump",
+                        "America",
+                        "American"
+                    ],
+                    "distinct_events": [
+                        "Tehran conducts retaliatory ballistic missile tests",
+                        "IAEA reports critical uranium enrichment levels",
+                        "European allies issue joint plea for restraint"
+                    ],
+                    "event_keywords": {
+                        "high": [
+                            "Strike",
+                            "Threat",
+                            "Speech"
+                        ],
+                        "medium": [
+                            "Pre-emptive",
+                            "Conflict",
+                            "Rally"
+                        ],
+                        "low": [
+                            "Defense",
+                            "Security",
+                            "Escalation"
+                        ]
+                    },
+                    "keywords_delta": {
+                        "added": {
+                            "high": [
+                                "Trump",
+                                "Iran",
+                                "Nuclear"
+                            ],
+                            "medium": [
+                                "Tehran",
+                                "Sanctions",
+                                "Military"
+                            ],
+                            "low": [
+                                "Ballistic",
+                                "Enrichment",
+                                "Diplomacy"
+                            ]
+                        },
+                        "removed": []
+                    },
+                    "articles": [
+                        {
+                            "headline": "Trump Vows 'Decisive Action' Against Iranian Nuclear Sites",
+                            "summary": "During a campaign event in Florida, Donald Trump signaled a return to maximum pressure, suggesting pre-emptive strikes if Iran continues enrichment.",
+                            "source": "Reuters",
+                            "url": "https://www.reuters.com/world/trump-iran-nuclear-threat-2026-05-14",
+                            "published_date": "2026-05-14"
+                        },
+                        {
+                            "headline": "Tehran Launches Missile Drill in Response to Trump Rhetoric",
+                            "summary": "Iran's Revolutionary Guard conducted large-scale naval exercises in the Strait of Hormuz hours after American political rhetoric intensified.",
+                            "source": "The Associated Press",
+                            "url": "https://apnews.com/article/iran-missile-test-trump-response",
+                            "published_date": "2026-05-14"
+                        },
+                        {
+                            "headline": "Global Markets Shaken by Escalating US-Iran Tensions",
+                            "summary": "Oil prices surged following statements from the former President regarding potential military engagement with Tehran's energy and nuclear infrastructure.",
+                            "source": "The Wall Street Journal",
+                            "url": "https://www.wsj.com/articles/markets-react-to-trump-iran-tensions-2026",
+                            "published_date": "2026-05-13"
+                        }
+                    ],
+                    "videos_tagged": [
+                        "https://www.youtube.com/watch?v=y1iyRFrGdV0",
+                        "https://www.youtube.com/watch?v=lvstpE7oPYs",
+                        "https://www.youtube.com/watch?v=OaOljyek-fw",
+                        "https://www.youtube.com/watch?v=LRIWyHIZGk0",
+                        "https://www.youtube.com/watch?v=-C-ix-TpcHI",
+                        "https://www.youtube.com/watch?v=_UxXKNXfgq0",
+                        "https://www.youtube.com/watch?v=td2VhYC5t-k",
+                        "https://www.youtube.com/watch?v=Zjq-K2fs2sk",
+                        "https://www.youtube.com/watch?v=etIz4oAg_wY"
+                    ]
+                }
+            ]
+        },
+        {
+            "story_id": "1550285a-9ce8-424a-ade5-7bbe9639453a",
+            "story_title": "Iran Seizes Hormuz Oil Tanker",
+            "canonical_entities": [
+                "Hormuz",
+                "Iran"
+            ],
+            "keywords": {
+                "high": [
+                    "IRGC",
+                    "Hormuz",
+                    "Iran"
+                ],
+                "medium": [
+                    "Tanker",
+                    "Crude",
+                    "Maritime"
+                ],
+                "low": [
+                    "Sanctions",
+                    "Security",
+                    "Trade"
+                ]
+            },
+            "status": "active",
+            "first_seen": "2026-05-14",
+            "last_updated": "2026-05-14",
+            "timeline": [
+                {
+                    "event_id": "c880d1c7-f3f6-4a8f-979a-7749c0cf06be",
+                    "event_title": "Iran Seizes Hormuz Oil Tanker",
+                    "date": "2026-05-14",
+                    "batch_id": "batch_20260514_125153",
+                    "summary": "Iranian Revolutionary Guard forces boarded and detained a British-flagged vessel, citing maritime violations amid escalating regional tensions.",
+                    "new_entities_introduced": [
+                        "Hormuz",
+                        "Iran"
+                    ],
+                    "distinct_events": [
+                        "US Fifth Fleet deployment to the Gulf",
+                        "European Union announces maritime sanctions",
+                        "Global oil prices surge five percent"
+                    ],
+                    "event_keywords": {
+                        "high": [
+                            "Seizure",
+                            "UK",
+                            "Navy"
+                        ],
+                        "medium": [
+                            "Detention",
+                            "Vessel",
+                            "Escort"
+                        ],
+                        "low": [
+                            "Patrol",
+                            "Fleet",
+                            "Stena"
+                        ]
+                    },
+                    "keywords_delta": {
+                        "added": {
+                            "high": [
+                                "IRGC",
+                                "Hormuz",
+                                "Iran"
+                            ],
+                            "medium": [
+                                "Tanker",
+                                "Crude",
+                                "Maritime"
+                            ],
+                            "low": [
+                                "Sanctions",
+                                "Security",
+                                "Trade"
+                            ]
+                        },
+                        "removed": []
+                    },
+                    "articles": [
+                        {
+                            "headline": "IRGC Seizes UK-Flagged Oil Tanker in Strait of Hormuz",
+                            "summary": "Iranian Revolutionary Guard forces boarded and detained a British-flagged vessel, citing maritime violations amid escalating regional tensions.",
+                            "source": "Reuters",
+                            "url": "https://www.reuters.com/world/middle-east/iran-seizes-vessel-hormuz-2026-05-14",
+                            "published_date": "2026-05-14"
+                        },
+                        {
+                            "headline": "US Navy Responds to Iranian Seizure in Vital Waterway",
+                            "summary": "The US Fifth Fleet has moved assets toward the Strait of Hormuz following the detention of a commercial tanker by Iranian authorities.",
+                            "source": "Al Jazeera",
+                            "url": "https://www.aljazeera.com/news/2026/5/14/us-navy-monitors-hormuz-tensions",
+                            "published_date": "2026-05-14"
+                        },
+                        {
+                            "headline": "Global Oil Markets React to Hormuz Shipping Disruptions",
+                            "summary": "Energy analysts warn of sustained price volatility as one of the world's most critical transit chokepoints faces renewed military activity.",
+                            "source": "Financial Times",
+                            "url": "https://www.ft.com/content/oil-prices-spike-hormuz-seizure-2026",
+                            "published_date": "2026-05-13"
+                        }
+                    ],
+                    "videos_tagged": [
+                        "https://www.youtube.com/watch?v=jL32qitvfnM",
+                        "https://www.youtube.com/watch?v=4JRGjnoihYg",
+                        "https://www.youtube.com/watch?v=0-Kk07l2foQ",
+                        "https://www.youtube.com/watch?v=EkmOu-tIFjU",
+                        "https://www.youtube.com/watch?v=pUCFkwmnPK8",
+                        "https://www.youtube.com/watch?v=is9iz0Ozf2s",
+                        "https://www.youtube.com/watch?v=cpkiFDJeNiA",
+                        "https://www.youtube.com/watch?v=CLAQtHrGvHI"
+                    ]
+                }
+            ]
+        },
+        {
+            "story_id": "fa8e51f7-8bd2-480d-8a27-b16ed9afae7d",
+            "story_title": "Israel Iran US Cyber Conflict",
+            "canonical_entities": [
+                "Israel",
+                "US Israel",
+                "Iran"
+            ],
+            "keywords": {
+                "high": [
+                    "Israel",
+                    "Iran",
+                    "USIsrael"
+                ],
+                "medium": [
+                    "Conflict",
+                    "Cyberattack",
+                    "Geopolitics"
+                ],
+                "low": [
+                    "Security",
+                    "Diplomacy",
+                    "Region"
+                ]
+            },
+            "status": "active",
+            "first_seen": "2026-05-14",
+            "last_updated": "2026-05-14",
+            "timeline": [
+                {
+                    "event_id": "1a9d55fb-02ff-4dc5-98dc-809b977540bb",
+                    "event_title": "Israel Iran US Cyber Conflict",
+                    "date": "2026-05-14",
+                    "batch_id": "batch_20260514_125153",
+                    "summary": "Tehran-linked cyber actors successfully breached several Israeli water control systems, prompting the US Treasury to impose immediate sanctions on associated Iranian tech entities to deter further aggression.",
+                    "new_entities_introduced": [
+                        "Israel",
+                        "US Israel",
+                        "Iran"
+                    ],
+                    "distinct_events": [
+                        "Iranian cyberattack on Israeli water infrastructure",
+                        "US Treasury sanctions Iranian technology firms",
+                        "Israeli Defense Ministry emergency cabinet meeting",
+                        "UN Security Council briefing on regional escalation"
+                    ],
+                    "event_keywords": {
+                        "high": [
+                            "Sanctions",
+                            "Malware"
+                        ],
+                        "medium": [
+                            "Treasury",
+                            "Tehran",
+                            "Infrastructure"
+                        ],
+                        "low": [
+                            "TelAviv",
+                            "Defense",
+                            "Hacking"
+                        ]
+                    },
+                    "keywords_delta": {
+                        "added": {
+                            "high": [
+                                "Israel",
+                                "Iran",
+                                "USIsrael"
+                            ],
+                            "medium": [
+                                "Conflict",
+                                "Cyberattack",
+                                "Geopolitics"
+                            ],
+                            "low": [
+                                "Security",
+                                "Diplomacy",
+                                "Region"
+                            ]
+                        },
+                        "removed": []
+                    },
+                    "articles": [
+                        {
+                            "headline": "Iran Cyberattack Targets Israeli Water Grid; US Responds with Economic Sanctions",
+                            "summary": "Tehran-linked cyber actors successfully breached several Israeli water control systems, prompting the US Treasury to impose immediate sanctions on associated Iranian tech entities to deter further aggression.",
+                            "source": "Reuters",
+                            "url": "https://www.reuters.com/world/middle-east/iran-cyber-israel-us-2026-05-14",
+                            "published_date": "2026-05-14"
+                        },
+                        {
+                            "headline": "Israel Weighs Military Response to Iranian Digital Sabotage",
+                            "summary": "Following a major breach of civil infrastructure, Israeli defense officials and US counterparts met to discuss retaliatory measures against Tehran's state-sponsored hacking groups.",
+                            "source": "The Associated Press",
+                            "url": "https://apnews.com/article/israel-iran-cyber-escalation-2026",
+                            "published_date": "2026-05-13"
+                        },
+                        {
+                            "headline": "Escalating Tensions as Tehran Rejects Cyberattack Allegations",
+                            "summary": "Iran's foreign ministry denied involvement in the recent digital infrastructure breach in Israel, while the US provided intelligence linking the attack to the IRGC.",
+                            "source": "Al Jazeera",
+                            "url": "https://www.aljazeera.com/news/2026/5/14/iran-denies-involvement-in-israel-cyber-attack",
+                            "published_date": "2026-05-14"
+                        }
+                    ],
+                    "videos_tagged": []
+                }
+            ]
+        },
+        {
+            "story_id": "c657e722-9537-466e-80b1-9da0f67efb5e",
+            "story_title": "China Iran Energy Infrastructure Pact",
+            "canonical_entities": [
+                "China",
+                "Iran"
+            ],
+            "keywords": {
+                "high": [
+                    "Beijing",
+                    "Tehran",
+                    "Geopolitics"
+                ],
+                "medium": [
+                    "Sanctions",
+                    "Partnership",
+                    "Eurasia"
+                ],
+                "low": [
+                    "Trade",
+                    "Diplomacy",
+                    "Security"
+                ]
+            },
+            "status": "active",
+            "first_seen": "2026-05-14",
+            "last_updated": "2026-05-14",
+            "timeline": [
+                {
+                    "event_id": "0e64d06c-8307-480c-ac52-1059ae119613",
+                    "event_title": "China Iran Energy Infrastructure Pact",
+                    "date": "2026-05-14",
+                    "batch_id": "batch_20260514_125153",
+                    "summary": "China and Iran have formalized a $40 billion agreement to construct a natural gas pipeline connecting the South Pars field to western China, aimed at securing long-term energy supplies and deepening bilateral economic ties.",
+                    "new_entities_introduced": [
+                        "China",
+                        "Iran"
+                    ],
+                    "distinct_events": [
+                        "US secondary sanctions warning",
+                        "Tehran refinery modernization project",
+                        "Joint naval security patrol announcement"
+                    ],
+                    "event_keywords": {
+                        "high": [
+                            "Pipeline",
+                            "Natural",
+                            "Gas"
+                        ],
+                        "medium": [
+                            "Investment",
+                            "Infrastructure",
+                            "Contract"
+                        ],
+                        "low": [
+                            "Construction",
+                            "Refinery",
+                            "Transit"
+                        ]
+                    },
+                    "keywords_delta": {
+                        "added": {
+                            "high": [
+                                "Beijing",
+                                "Tehran",
+                                "Geopolitics"
+                            ],
+                            "medium": [
+                                "Sanctions",
+                                "Partnership",
+                                "Eurasia"
+                            ],
+                            "low": [
+                                "Trade",
+                                "Diplomacy",
+                                "Security"
+                            ]
+                        },
+                        "removed": []
+                    },
+                    "articles": [
+                        {
+                            "headline": "China and Iran Sign Landmark $40 Billion Energy Pipeline Agreement",
+                            "summary": "China and Iran have formalized a $40 billion agreement to construct a natural gas pipeline connecting the South Pars field to western China, aimed at securing long-term energy supplies and deepening bilateral economic ties.",
+                            "source": "Reuters",
+                            "url": "https://www.reuters.com/world/china-iran-energy-deal-2026-05-14",
+                            "published_date": "2026-05-14"
+                        },
+                        {
+                            "headline": "Washington Signals Sanctions Following Tehran-Beijing Trade Deal",
+                            "summary": "The US State Department issued a warning that any entities involved in the new China-Iran energy project could face severe secondary sanctions, escalating diplomatic tensions between Washington and Beijing.",
+                            "source": "Al Jazeera",
+                            "url": "https://www.aljazeera.com/news/2026/5/14/us-warns-china-iran-sanctions",
+                            "published_date": "2026-05-14"
+                        },
+                        {
+                            "headline": "New Energy Corridor: How China’s Iranian Investment Reshapes Central Asia",
+                            "summary": "Analysis of the new pipeline suggests it will significantly reduce Iran's economic isolation while providing China with a stable overland energy route that bypasses traditional maritime chokepoints in the Malacca Strait.",
+                            "source": "South China Morning Post",
+                            "url": "https://www.scmp.com/news/china/diplomacy/article/2026-05-13/energy-corridor-geopolitics",
+                            "published_date": "2026-05-13"
+                        }
+                    ],
+                    "videos_tagged": [
+                        "https://www.youtube.com/watch?v=SNS_e1EZUK4",
+                        "https://www.youtube.com/watch?v=KMXbBUFbXs4",
+                        "https://www.youtube.com/watch?v=qHdoROy4NuI",
+                        "https://www.youtube.com/watch?v=87UeGKMtyrI",
+                        "https://www.youtube.com/watch?v=QhdCeo80BcA"
+                    ]
+                }
+            ]
+        }
+    ]
+}
